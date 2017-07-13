@@ -1,1 +1,1 @@
-![](https://www.linkedin.com/feed/update/urn:li:activity:6291330810834411520/)Welcome to the Micro-Olli wiki!
+![](http://image-store.slidesharecdn.com/6fe3184b-88c0-48a5-81b3-96e96872ee31-original.jpeg)Welcome to the Micro-Olli wiki!
