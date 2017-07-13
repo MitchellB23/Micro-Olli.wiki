@@ -1,1 +1,1 @@
-Welcome to the Micro-Olli wiki!
+![](https://www.linkedin.com/feed/update/urn:li:activity:6291330810834411520/)Welcome to the Micro-Olli wiki!
